@@ -1,20 +1,20 @@
 {
   "name": "whim",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "main": "src/Whim.mad",
   "importAliases": {
     ".": "src"
   },
   "dependencies": [
     {
-      "minVersion": "0.2.0",
-      "url": "https://github.com/brekk/study/archive/refs/tags/v0.2.0.zip",
-      "description": "Study"
+      "description": "Study",
+      "url": "https://github.com/brekk/study/archive/refs/tags/v0.2.2.zip",
+      "minVersion": "0.2.2"
     },
     {
-      "minVersion": "1.0.2",
-      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v1.0.2.zip",
-      "description": "PartyBus"
+      "description": "PartyBus",
+      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v1.0.8.zip",
+      "minVersion": "1.0.8"
     }
   ]
 }
